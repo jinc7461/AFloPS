@@ -1,9 +1,7 @@
 ## Overview
 
-This appendix contains:
-
-1. **Manuscript with Appendix**: `Manuscript_with_appendix.pdf`  
-2. **Code Implementation of Proposed Algorithms**:
+This repository is the Official code for A-FloPS: Accelerating Diffusion Sampling with Adaptive Flow Path Sampler.
+It contains:
    - `utils.py`: Implementation of **AFloPS** for DiT and **A‑Euler** for SDv3.5.  
    - `vis.ipynb`: Code for generating **Figure 1** in the paper.  
    - `vis_sd3.ipynb`: Code for generating **Figure 2** in the paper.  
