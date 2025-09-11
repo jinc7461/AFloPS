@@ -115,3 +115,17 @@ COCO_FILE = "/coco_path/coco/annotations/captions_val2017.json"
 ```bash
 python gpt.py
 ```
+
+## Citation
+If you find this project useful in your research, please consider citing:  
+
+```bibtex
+@misc{jin2025aflopsacceleratingdiffusionsampling,
+      title={A-FloPS: Accelerating Diffusion Sampling with Adaptive Flow Path Sampler}, 
+      author={Cheng Jin and Zhenyu Xiao and Yuantao Gu},
+      year={2025},
+      eprint={2509.00036},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2509.00036}, 
+}
